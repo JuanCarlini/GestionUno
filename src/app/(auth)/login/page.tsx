@@ -11,6 +11,9 @@ export default function LoginPage() {
         <p className="text-muted-foreground">Iniciar sesión en el sistema</p>
       </div>
       <LoginForm />
+      <p className="text-center text-xs text-muted-foreground">
+        © {new Date().getFullYear()} Gestión Uno · Compras y pagos para constructoras
+      </p>
     </div>
   )
 }
