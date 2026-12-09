@@ -20,7 +20,7 @@ Node.js 18.18 o superior y npm.
 npm install
 ```
 
-Crear un archivo `.env.local` en la raíz con las siguientes variables:
+Copiar `.env.example` a `.env.local` (`cp .env.example .env.local`) y completar:
 
 ```
 NEXT_PUBLIC_SUPABASE_URL

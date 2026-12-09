@@ -21,6 +21,7 @@ scratch_*.log
 
 # env files
 .env*
+!.env.example
 
 # material criptográfico y secretos — nunca commitear
 *.pem
